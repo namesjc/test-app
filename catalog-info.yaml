@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-app
+  description: Test Application
+  annotations:
+    backstage.io/kubernetes-id: test-app
+    backstage.io/kubernetes-label-selector: 'app.kubernetes.io/name=test-app'
+    backstage.io/source-location: url:https://github.com/namesjc/test-app
+    backstage.io/techdocs-ref: .
+    github.com/project-slug: namesjc/test-app
+spec:
+  type: website
+  system: system:default/backstage
+  lifecycle: dev
+  owner: user:default/namesjc
